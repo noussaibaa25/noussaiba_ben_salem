@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Commande | Sayba</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <a class="logo" href="index.html">
+      <img src="images/logo.svg" alt="" width="40" height="40">
+      <span>Sayba</span>
+    </a>
+
+    <button class="menu-btn" id="menu-btn" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+
+    <nav class="menu" id="menu">
+      <ul>
+        <li><a href="index.html" title="Accueil">🏠</a></li>
+        <li><a href="produits.html" aria-current="page" title="Catalogue">🛍️</a></li>
+        <li><a href="panier.html" title="Panier">🛒 <span class="badge" id="compteur">0</span></a></li>
+        <li><a href="commande.html" title="Commande">📦</a></li>
+      </ul>
+    </nav>
+</header>
+  <main>
+    <section class="section etroit">
+      <h1>Ma commande</h1>
+      <div class="boite resume">
+        <p>Sous-total : <strong id="sous-total">0 DT</strong></p>
+        <p>Livraison : <strong id="frais">0 DT</strong></p>
+        <p class="total">Total : <strong id="total-commande">0 DT</strong></p>
+      </div>
+
+      <form id="formulaire" class="boite" novalidate>
+        <div class="champ">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" name="nom" autocomplete="family-name">
+          <small class="erreur" id="erreur-nom"></small>
+        </div>
+        <div class="champ">
+          <label for="prenom">Prénom</label>
+          <input type="text" id="prenom" name="prenom" autocomplete="given-name">
+          <small class="erreur" id="erreur-prenom"></small>
+        </div>
+        <div class="champ">
+          <label for="email">Adresse e-mail</label>
+          <input type="email" id="email" name="email" autocomplete="email" placeholder="nom@exemple.com">
+          <small class="erreur" id="erreur-email"></small>
+        </div>
+        <div class="champ">
+          <label for="telephone">Téléphone (8 chiffres)</label>
+          <input type="tel" id="telephone" name="telephone" autocomplete="tel" placeholder="20 123 456">
+          <small class="erreur" id="erreur-telephone"></small>
+        </div>
+        <div class="champ">
+          <label for="adresse">Adresse de livraison</label>
+          <input type="text" id="adresse" name="adresse" autocomplete="street-address">
+          <small class="erreur" id="erreur-adresse"></small>
+        </div>
+        <div class="champ">
+          <label for="ville">Ville</label>
+          <input type="text" id="ville" name="ville" autocomplete="address-level2">
+          <small class="erreur" id="erreur-ville"></small>
+        </div>
+        <div class="champ">
+          <label for="codepostal">Code postal (4 chiffres)</label>
+          <input type="text" id="codepostal" name="codepostal" inputmode="numeric" autocomplete="postal-code">
+          <small class="erreur" id="erreur-codepostal"></small>
+        </div>
+        <fieldset class="champ">
+          <legend>Mode de livraison</legend>
+          <label><input type="radio" name="livraison" value="7"> Standard, 3 à 5 jours (7 DT)</label>
+          <label><input type="radio" name="livraison" value="12"> Express, 24 h (12 DT)</label>
+          <label><input type="radio" name="livraison" value="0"> Retrait en boutique (gratuit)</label>
+          <small class="erreur" id="erreur-livraison"></small>
+        </fieldset>
+        <fieldset class="champ">
+          <legend>Mode de paiement (fictif)</legend>
+          <label><input type="radio" name="paiement" value="especes"> Espèces à la livraison</label>
+          <label><input type="radio" name="paiement" value="carte"> Carte (simulation, aucun numéro demandé)</label>
+          <label><input type="radio" name="paiement" value="virement"> Virement (simulation)</label>
+          <small class="erreur" id="erreur-paiement"></small>
+        </fieldset>
+        <p class="erreur" id="erreur-panier"></p>
+        <button type="submit" class="btn">Valider la commande</button>
+      </form>
+
+      <div class="boite succes" id="confirmation" hidden tabindex="-1">
+        <img src="images/logo.svg" alt="" width="64" height="64">
+        <h2>Merci <span id="client"></span> !</h2>
+        <p>Votre commande fictive est enregistrée. Aucun paiement n’a été effectué.</p>
+        <a class="btn" href="index.html">Retour à l’accueil</a>
+      </div>
+    </section>
+  </main>
+
+ <footer class="pied">
+    <div class="footer-logo">
+        <img src="images/logo.svg" alt="Logo Sayba" width="40" height="40">
+        <span>Sayba</span>
+    </div>
+
+    <div class="footer-contact">
+        <h3>Contact</h3>
+        <p>📧 Email : sayba@gmail.com</p>
+        <p>📱 Instagram : @sayba</p>
+        <p>📍 Tunisie</p>
+    </div>
+
+    <div class="footer-links">
+        <h3>Navigation</h3>
+        <a href="index.html">🏠 Accueil</a>
+        <a href="produits.html">🛍️ Catalogue</a>
+        <a href="panier.html">🛒 Panier</a>
+        <a href="commande.html">📦 Commande</a>
+    </div>
+
+    <p class="copyright">© 2026 Sayba — Tous droits réservés.</p>
+</footer>
+  <div class="message" id="message" role="status"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panier | Sayba</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <a class="logo" href="index.html">
+      <img src="images/logo.svg" alt="" width="40" height="40">
+      <span>Sayba</span>
+    </a>
+
+    <button class="menu-btn" id="menu-btn" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+
+    <nav class="menu" id="menu">
+      <ul>
+        <li><a href="index.html" title="Accueil">🏠</a></li>
+        <li><a href="produits.html" aria-current="page" title="Catalogue">🛍️</a></li>
+        <li><a href="panier.html" title="Panier">🛒 <span class="badge" id="compteur">0</span></a></li>
+        <li><a href="commande.html" title="Commande">📦</a></li>
+      </ul>
+    </nav>
+</header>
+
+  <main>
+    <section class="section etroit">
+      <h1>Mon panier</h1>
+      <div id="panier-vide" class="boite" hidden>
+        <p>Votre panier est vide.</p>
+        <a class="btn" href="produits.html">Voir les produits</a>
+      </div>
+      <div id="panier-contenu" hidden>
+        <ul id="liste-panier"></ul>
+        <div class="boite resume">
+          <p>Nombre d’articles : <strong id="nb-articles">0</strong></p>
+          <p class="total">Total (hors livraison) : <strong id="total">0 DT</strong></p>
+          <a class="btn" href="commande.html">Passer la commande</a>
+        </div>
+      </div>
+      
+      <template id="modele-ligne">
+        <li class="ligne">
+          <img src="images/produit1.jpg" alt="" width="90" height="90">
+          <div>
+            <h2 class="ligne-nom"></h2>
+            <p class="ligne-prix"></p>
+          </div>
+          <div class="compteur">
+            <button type="button" class="moins" aria-label="Diminuer la quantité">−</button>
+            <span class="ligne-quantite"></span>
+            <button type="button" class="plus" aria-label="Augmenter la quantité">+</button>
+          </div>
+          <p>Sous-total : <strong class="ligne-sous-total"></strong></p>
+          <button type="button" class="supprimer">Supprimer</button>
+        </li>
+      </template>
+    </section>
+  </main>
+
+ <footer class="pied">
+    <div class="footer-logo">
+        <img src="images/logo.svg" alt="Logo Sayba" width="40" height="40">
+        <span>Sayba</span>
+    </div>
+
+    <div class="footer-contact">
+        <h3>Contact</h3>
+        <p>📧 Email : sayba@gmail.com</p>
+        <p>📱 Instagram : @sayba</p>
+        <p>📍 Tunisie</p>
+    </div>
+
+    <div class="footer-links">
+        <h3>Navigation</h3>
+        <a href="index.html">🏠 Accueil</a>
+        <a href="produits.html">🛍️ Catalogue</a>
+        <a href="panier.html">🛒 Panier</a>
+        <a href="commande.html">📦 Commande</a>
+    </div>
+
+    <p class="copyright">© 2026 Sayba — Tous droits réservés.</p>
+</footer>
+  <div class="message" id="message" role="status"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>

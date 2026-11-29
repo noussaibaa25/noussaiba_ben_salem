@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catalogue | Sayba</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="entete">
+    <a class="logo" href="index.html">
+      <img src="images/logo.svg" alt="" width="40" height="40">
+      <span>Sayba</span>
+    </a>
+
+    <button class="menu-btn" id="menu-btn" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+
+    <nav class="menu" id="menu">
+      <ul>
+        <li><a href="index.html" title="Accueil">🏠</a></li>
+        <li><a href="produits.html" aria-current="page" title="Catalogue">🛍️</a></li>
+        <li><a href="panier.html" title="Panier">🛒 <span class="badge" id="compteur">0</span></a></li>
+        <li><a href="commande.html" title="Commande">📦</a></li>
+      </ul>
+    </nav>
+</header>
+
+  <main>
+    <section class="section">
+      <h1>Catalogue</h1>
+      <form class="filtres" id="filtres" role="search">
+        <label>Rechercher
+          <input type="search" id="recherche" placeholder="Ex : montre">
+        </label>
+        <label>Catégorie
+          <select id="categorie"><option value="toutes">Toutes</option>
+          <option value="accessoires">Accessoires</option>
+            <option value="bijoux">Bijoux</option><option value="beaute">Beauté</option>
+            </select>
+        </label>
+      </form>
+      <p id="aucun" hidden>Aucun produit ne correspond à votre recherche.</p>
+      <div class="grille">
+
+
+      <article class="carte apparition" data-categorie="accessoires" data-nom="Sac Bonbon">
+        <a href="produit.html?id=1"><img src="images/2.jpg" alt="Sac Bonbon" width="600" height="600"></a>
+        <div class="carte-texte">
+          <p class="etiquette">Accessoires</p>
+          <h3><a href="produit.html?id=1">Sac Bonbon</a></h3>
+          <p>Sac à main rose, chic et pratique.</p>
+          <p class="prix">89 DT</p>
+          <button type="button" class="btn ajouter" data-id="1" data-nom="Sac Bonbon" data-prix="89" data-image="images/2.jpg">Ajouter au panier</button>
+        </div>
+      </article>
+
+
+      <article class="carte apparition" data-categorie="bijoux" data-nom="Boucles Perle">
+        <a href="produit.html?id=2"><img src="images/b.jpg" alt="Boucles Perle" width="600" height="600"></a>
+        <div class="carte-texte">
+          <p class="etiquette">Bijoux</p>
+          <h3><a href="produit.html?id=2">Boucles Perle</a></h3>
+          <p>Boucles d’oreilles perles élégantes.</p>
+          <p class="prix">35 DT</p>
+          <button type="button" class="btn ajouter" data-id="2" data-nom="Boucles Perle" data-prix="35" data-image="images/b.jpg">Ajouter au panier</button>
+        </div>
+      </article>
+      <article class="carte apparition" data-categorie="beaute" data-nom="Parfum Pétale">
+        <a href="produit.html?id=3"><img src="images/p.png" alt="Parfum Pétale" width="600" height="600"></a>
+        <div class="carte-texte">
+          <p class="etiquette">Beauté</p>
+          <h3><a href="produit.html?id=3">Parfum Pétale</a></h3>
+          <p>Parfum floral doux, 50 ml.</p>
+          <p class="prix">120 DT</p>
+          <button type="button" class="btn ajouter" data-id="3" data-nom="Parfum Pétale" data-prix="120" data-image="images/p.png">Ajouter au panier</button>
+        </div>
+      </article>
+      <article class="carte apparition" data-categorie="accessoires" data-nom="Montre Aurore">
+        <a href="produit.html?id=5"><img src="images/l.jpg" alt="Montre Aurore" width="600" height="600"></a>
+        <div class="carte-texte">
+          <p class="etiquette">Accessoires</p>
+          <h3><a href="produit.html?id=5">Montre Aurore</a></h3>
+          <p>Montre fine au bracelet lavande.</p>
+          <p class="prix">150 DT</p>
+          <button type="button" class="btn ajouter" data-id="5" data-nom="Montre Aurore" data-prix="150" data-image="images/l.jpg">Ajouter au panier</button>
+        </div>
+      </article>
+      <article class="carte apparition" data-categorie="accessoires" data-nom="Écharpe Nuage">
+        <a href="produit.html?id=6"><img src="images/a.jpg" alt="Écharpe Nuage" width="600" height="600"></a>
+        <div class="carte-texte">
+          <p class="etiquette">Accessoires</p>
+          <h3><a href="produit.html?id=6">Écharpe Nuage</a></h3>
+          <p>Écharpe douce et chaude.</p>
+          <p class="prix">45 DT</p>
+          <button type="button" class="btn ajouter" data-id="6" data-nom="Écharpe Nuage" data-prix="45" data-image="images/a.jpg">Ajouter au panier</button>
+        </div>
+      </article>
+
+
+         <article class="carte apparition" data-categorie="accessoires" data-nom="Sac vanille">
+        <a href="produit.html?id=9"><img src="images/11.png" alt="Sac vanille" width="600" height="600"></a>
+        <div class="carte-texte">
+          <p class="etiquette">Accessoires</p>
+          <h3><a href="produit.html?id=9">Sac vanille</a></h3>
+          <p>Sac à main jaune, chic et pratique.</p>
+          <p class="prix">70 DT</p>
+          <button type="button" class="btn ajouter" data-id="1" data-nom="Sac vanille" data-prix="70" data-image="images/11.jpg">Ajouter au panier</button>
+        </div>
+      </article>
+      
+      
+      <article class="carte apparition" data-categorie="beaute" data-nom="Rouge Velours">
+        <a href="produit.html?id=8"><img src="images/v.png" alt="Rouge Velours" width="600" height="600"></a>
+        <div class="carte-texte">
+          <p class="etiquette">Beauté</p>
+          <h3><a href="produit.html?id=8">Rouge Velours</a></h3>
+          <p>Rouge à lèvres fini mat.</p>
+          <p class="prix">30 DT</p>
+          <button type="button" class="btn ajouter" data-id="8" data-nom="Rouge Velours" data-prix="30" data-image="images/v.png">Ajouter au panier</button>
+        </div>
+      </article>
+      </div>
+    </section>
+  </main>
+
+ <footer class="pied">
+    <div class="footer-logo">
+        <img src="images/logo.svg" alt="Logo Sayba" width="40" height="40">
+        <span>Sayba</span>
+    </div>
+
+    <div class="footer-contact">
+        <h3>Contact</h3>
+        <p>📧 Email : sayba@gmail.com</p>
+        <p>📱 Instagram : @sayba</p>
+        <p>📍 Tunisie</p>
+    </div>
+
+    <div class="footer-links">
+        <h3>Navigation</h3>
+        <a href="index.html">🏠 Accueil</a>
+        <a href="produits.html">🛍️ Catalogue</a>
+        <a href="panier.html">🛒 Panier</a>
+        <a href="commande.html">📦 Commande</a>
+    </div>
+
+    <p class="copyright">© 2026 Sayba — Tous droits réservés.</p>
+</footer>
+
+  <div class="message" id="message" role="status"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>

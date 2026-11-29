@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accueil | Sayba</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <a class="logo" href="index.html">
+      <img src="images/logo.svg" alt="" width="40" height="40">
+      <span>Sayba</span>
+    </a>
+
+    <button class="menu-btn" id="menu-btn" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+
+    <nav class="menu" id="menu">
+      <ul>
+        <li><a href="index.html" title="Accueil">🏠</a></li>
+        <li><a href="produits.html" aria-current="page" title="Catalogue">🛍️</a></li>
+        <li><a href="panier.html" title="Panier">🛒 <span class="badge" id="compteur">0</span></a></li>
+        <li><a href="commande.html" title="Commande">📦</a></li>
+      </ul>
+    </nav>
+</header>
+  <main>
+<section class="banniere">
+
+    <div class="banniere-texte">
+        <h1>Un peu de douceur chaque jour</h1>
+
+        <p>
+            Accessoires, bijoux, beauté et décoration
+            à petits prix, livrés partout en Tunisie.
+        </p>
+
+        <a class="btn" href="produits.html">
+            Découvrir le catalogue →
+        </a>
+    </div>
+
+    <div class="banniere-image">
+        <div class="cercle"></div>
+        <img id="sac" src="images/0.png" alt="Sac">
+    </div>
+
+</section>
+</section>
+
+    <section class="section">
+      <h2>Nos catégories</h2>
+      <div class="categories">
+        <a class="categorie apparition" href="produits.html?categorie=accessoires">
+          <img src="images/a.jpg" alt="" width="600" height="600">
+          <span>Accessoires</span>
+        </a>
+        <a class="categorie apparition" href="produits.html?categorie=bijoux">
+          <img src="images/b.jpg" alt="" width="600" height="600">
+          <span>Bijoux</span>
+        </a>
+        <a class="categorie apparition" href="produits.html?categorie=beaute">
+          <img src="images/bau.jpg" alt="" width="600" height="600">
+          <span>Beauté</span>
+        </a>
+       
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Produits mis en avant</h2>
+      <div class="grille">
+      <article class="carte apparition" data-categorie="accessoires" data-nom="Sac Bonbon">
+        <a href="produit.html?id=1"><img src="images/2.jpg" alt="Sac Bonbon" width="600" height="600"></a>
+        <div class="carte-texte">
+          <p class="etiquette">Accessoires</p>
+          <h3><a href="produit.html?id=1">Sac Bonbon</a></h3>
+          <p>Sac à main rose, chic et pratique.</p>
+          <p class="prix">89 DT</p>
+          <button type="button" class="btn ajouter" data-id="1" data-nom="Sac Bonbon" data-prix="89" data-image="images/2.jpg">Ajouter au panier</button>
+        </div>
+      </article>
+      <article class="carte apparition" data-categorie="beaute" data-nom="Parfum Pétale">
+        <a href="produit.html?id=3">
+          <img src="images/p.png" alt="Parfum Pétale" width="600" height="600"></a>
+        <div class="carte-texte">
+          <p class="etiquette">Beauté</p>
+          <h3><a href="produit.html?id=3">Parfum Pétale</a></h3>
+          <p>Parfum floral doux, 50 ml.</p>
+          <p class="prix">120 DT</p>
+          <button type="button" class="btn ajouter" data-id="3" data-nom="Parfum Pétale" data-prix="120" data-image="images/produit3.jpg">Ajouter au panier</button>
+        </div>
+      </article>
+      <article class="carte apparition" data-categorie="accessoires" data-nom="Montre Aurore">
+        <a href="produit.html?id=5"><img src="images/l.jpg" alt="Montre Aurore" width="600" height="600"></a>
+        <div class="carte-texte">
+          <p class="etiquette">Accessoires</p>
+          <h3><a href="produit.html?id=5">Montre Aurore</a></h3>
+          <p>Montre fine au bracelet lavande.</p>
+          <p class="prix">150 DT</p>
+          <button type="button" class="btn ajouter" data-id="5" data-nom="Montre Aurore" data-prix="150" data-image="images/produit5.jpg">Ajouter au panier</button>
+        </div>
+      </article>
+      
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="footer-logo">
+        <img src="images/logo.svg" alt="Logo Sayba" width="40" height="40">
+        <span>Sayba</span>
+    </div>
+
+    <div class="footer-contact">
+        <h3>Contact</h3>
+        <p>📧 Email : sayba@gmail.com</p>
+        <p>📱 Instagram : @sayba</p>
+        <p>📍 Tunisie</p>
+    </div>
+
+    <div class="footer-links">
+        <h3>Navigation</h3>
+        <a href="index.html">🏠 Accueil</a>
+        <a href="produits.html">🛍️ Catalogue</a>
+        <a href="panier.html">🛒 Panier</a>
+        <a href="commande.html">📦 Commande</a>
+    </div>
+
+    <p class="copyright">© 2026 Sayba — Tous droits réservés.</p>
+</footer>
+
+  <div class="message" id="message" role="status"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
+  

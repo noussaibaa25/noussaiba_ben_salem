@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fiche produit | Sayba</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <a class="logo" href="index.html">
+      <img src="images/logo.svg" alt="" width="40" height="40">
+      <span>Sayba</span>
+    </a>
+
+    <button class="menu-btn" id="menu-btn" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+
+    <nav class="menu" id="menu">
+      <ul>
+        <li><a href="index.html" title="Accueil">🏠</a></li>
+        <li><a href="produits.html" aria-current="page" title="Catalogue">🛍️</a></li>
+        <li><a href="panier.html" title="Panier">🛒 <span class="badge" id="compteur">0</span></a></li>
+        <li><a href="commande.html" title="Commande">📦</a></li>
+      </ul>
+    </nav>
+</header>
+
+  <main>
+    <p class="retour"><a href="produits.html">← Retour au catalogue</a></p>
+    <article class="fiche" id="produit-1">
+      <img src="images/2.jpg" alt="Sac Bonbon" width="600" height="600">
+      <div>
+        <p class="etiquette">Accessoires</p>
+        <h1>Sac Bonbon</h1>
+        <p class="prix">89 DT</p>
+        <p>Un sac à main au format idéal pour les cours comme pour les sorties. Il garde le téléphone, le porte-monnaie et un petit carnet bien rangés.</p>
+        <h2>Caractéristiques</h2>
+        <ul class="liste"><li>Matière : similicuir</li><li>Dimensions : 30 × 22 cm</li><li>Fermeture aimantée</li></ul>
+        <div class="achat">
+          <label>Quantité
+            <input type="number" class="quantite" min="1" max="20" value="1">
+          </label>
+          <button type="button" class="btn ajouter" data-id="1" data-nom="Sac Bonbon" data-prix="89" data-image="images/2.jpg">Ajouter au panier</button>
+        </div>
+      </div>
+    </article>
+
+
+
+
+    <article class="fiche" id="produit-2" hidden>
+      <img src="images/b.jpg" alt="Boucles Perle" width="600" height="600">
+      <div>
+        <p class="etiquette">Bijoux</p>
+        <h1>Boucles Perle</h1>
+        <p class="prix">35 DT</p>
+        <p>Des boucles d’oreilles pendantes avec une perle nacrée. Légères, elles se portent toute la journée.</p>
+        <h2>Caractéristiques</h2>
+        <ul class="liste"><li>Anneaux dorés rosés</li><li>Perles synthétiques</li><li>Longueur : 4 cm</li></ul>
+        <div class="achat">
+          <label>Quantité
+            <input type="number" class="quantite" min="1" max="20" value="1">
+          </label>
+          <button type="button" class="btn ajouter" data-id="2" data-nom="Boucles Perle" data-prix="35" data-image="images/b.jpg">Ajouter au panier</button>
+        </div>
+      </div>
+    </article>
+    <article class="fiche" id="produit-3" hidden>
+      <img src="images/p.png" alt="Parfum Pétale" width="600" height="600">
+      <div>
+        <p class="etiquette">Beauté</p>
+        <h1>Parfum Pétale</h1>
+        <p class="prix">120 DT</p>
+        <p>Un parfum aux notes de rose, de jasmin et de vanille. Une odeur fraîche et délicate.</p>
+        <h2>Caractéristiques</h2>
+        <ul class="liste"><li>Contenance : 50 ml</li><li>Famille : florale</li><li>Tenue : environ 6 heures</li></ul>
+        <div class="achat">
+          <label>Quantité
+            <input type="number" class="quantite" min="1" max="20" value="1">
+          </label>
+          <button type="button" class="btn ajouter" data-id="3" data-nom="Parfum Pétale" data-prix="120" data-image="images/p.png">Ajouter au panier</button>
+        </div>
+      </div>
+    </article>
+    <article class="fiche" id="produit-5" hidden>
+      <img src="images/l.jpg" alt="Montre Aurore" width="600" height="600">
+      <div>
+        <p class="etiquette">Accessoires</p>
+        <h1>Montre Aurore</h1>
+        <p class="prix">150 DT</p>
+        <p>Une montre simple et lisible avec un contour rose et un bracelet souple couleur lavande.</p>
+        <h2>Caractéristiques</h2>
+        <ul class="liste"><li>Mouvement à quartz</li><li>Diamètre : 34 mm</li><li>Bracelet en silicone</li></ul>
+        <div class="achat">
+          <label>Quantité
+            <input type="number" class="quantite" min="1" max="20" value="1">
+          </label>
+          <button type="button" class="btn ajouter" data-id="5" data-nom="Montre Aurore" data-prix="150" data-image="images/l.jpg">Ajouter au panier</button>
+        </div>
+      </div>
+    </article>
+    <article class="fiche" id="produit-6" hidden>
+      <img src="images/a.jpg" alt="Écharpe Nuage" width="600" height="600">
+      <div>
+        <p class="etiquette">Accessoires</p>
+        <h1>Écharpe Nuage</h1>
+        <p class="prix">45 DT</p>
+        <p>Une écharpe très douce aux trois tons pastel, parfaite pour l’hiver.</p>
+        <h2>Caractéristiques</h2>
+        <ul class="liste"><li>Acrylique doux</li><li>Longueur : 180 cm</li><li>Lavage à 30 °C</li></ul>
+        <div class="achat">
+          <label>Quantité
+            <input type="number" class="quantite" min="1" max="20" value="1">
+          </label>
+          <button type="button" class="btn ajouter" data-id="6" data-nom="Écharpe Nuage" data-prix="45" data-image="images/a.jpg">Ajouter au panier</button>
+        </div>
+      </div>
+    </article>
+    
+    
+    <article class="fiche" id="produit-8" hidden>
+      <img src="images/v.png" alt="Rouge Velours" width="600" height="600">
+      <div>
+        <p class="etiquette">Beauté</p>
+        <h1>Rouge Velours</h1>
+        <p class="prix">30 DT</p>
+        <p>Un rouge à lèvres au fini mat et confortable, dans une teinte rose framboise.</p>
+        <h2>Caractéristiques</h2>
+        <ul class="liste"><li>Fini : mat</li><li>Poids : 4 g</li><li>Teinte : rose framboise</li></ul>
+        <div class="achat">
+          <label>Quantité
+            <input type="number" class="quantite" min="1" max="20" value="1">
+          </label>
+          <button type="button" class="btn ajouter" data-id="8" data-nom="Rouge Velours" data-prix="30" data-image="images/v.png">Ajouter au panier</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="fiche" id="produit-9">
+      <img src="images/11.png" alt="Sac vanille" width="600" height="600">
+      <div>
+        <p class="etiquette">Accessoires</p>
+        <h1>Sac vanille</h1>
+        <p class="prix">70 DT</p>
+        <p>Un sac à main au format idéal pour les cours comme pour les sorties. Il garde le téléphone, le porte-monnaie et un petit carnet bien rangés.</p>
+        <h2>Caractéristiques</h2>
+        <ul class="liste"><li>Matière : similicuir</li><li>Dimensions : 30 × 22 cm</li><li>Fermeture aimantée</li></ul>
+        <div class="achat">
+          <label>Quantité
+            <input type="number" class="quantite" min="1" max="20" value="1">
+          </label>
+          <button type="button" class="btn ajouter" data-id="9" data-nom="Sac vanille" data-prix="70" data-image="images/11.png">Ajouter au panier</button>
+        </div>
+      </div>
+    </article>
+
+  </main>
+
+  <footer class="pied">
+    <div class="footer-logo">
+        <img src="images/logo.svg" alt="Logo Sayba" width="40" height="40">
+        <span>Sayba</span>
+    </div>
+
+    <div class="footer-contact">
+        <h3>Contact</h3>
+        <p>📧 Email : sayba@gmail.com</p>
+        <p>📱 Instagram : @sayba</p>
+        <p>📍 Tunisie</p>
+    </div>
+
+    <div class="footer-links">
+        <h3>Navigation</h3>
+        <a href="index.html">🏠 Accueil</a>
+        <a href="produits.html">🛍️ Catalogue</a>
+        <a href="panier.html">🛒 Panier</a>
+        <a href="commande.html">📦 Commande</a>
+    </div>
+
+    <p class="copyright">© 2026 Sayba — Tous droits réservés.</p>
+</footer>
+
+  <div class="message" id="message" role="status"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
